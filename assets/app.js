@@ -182,8 +182,8 @@
       '</section>' +
       '<section class="wrap" id="studio"><h2 class="section-title">Выберите режим<small>10 волшебных превращений в одной студии</small></h2><div class="modes" id="modes">' + cards + '</div></section>' +
       '<div class="wrap" id="panelHost"></div>' +
-      '<section class="wrap" id="apps"><h2 class="section-title">Каждое приложение — отдельно<small>У каждого своя ссылка, удобно отправлять в WhatsApp</small></h2><div class="standalone">' + sa + '</div></section>' +
-      '<section class="wrap"><h2 class="section-title">Как это работает</h2><div class="steps3">' +
+      '<section class="wrap" id="apps"><h2 class="section-title dark">Каждое приложение — отдельно<small>У каждого своя ссылка, удобно отправлять в WhatsApp</small></h2><div class="standalone">' + sa + '</div></section>' +
+      '<section class="wrap"><h2 class="section-title dark">Как это работает</h2><div class="steps3">' +
       '<div class="s3"><b>1</b><h3>Получите бесплатный ключ</h3><p>Один раз создайте свой ключ Gemini в Google AI Studio за 30 секунд. Для раскраски ключ не нужен.</p></div>' +
       '<div class="s3"><b>2</b><h3>Добавьте фото</h3><p>Сфотографируйте или выберите фото из галереи. Для семейного постера можно добавить до 6 фото.</p></div>' +
       '<div class="s3"><b>3</b><h3>Получите результат</h3><p>Выберите стиль и нажмите «Создать». Скачайте картинку или распечатайте на A4.</p></div>' +

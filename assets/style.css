@@ -208,3 +208,8 @@ button,input,select,textarea{font:inherit}
   @page{size:A4; margin:8mm}
 }
 [hidden]{display:none !important}
+
+img[src=""], img:not([src]){display:none !important}
+
+#standalone-apps .section-title, .light-section .section-title, .section-title.dark{color:#1f1638}
+#standalone-apps .section-title small, .light-section .section-title small, .section-title.dark small{color:#5e5478}
