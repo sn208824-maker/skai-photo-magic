@@ -159,6 +159,8 @@ button,input,select,textarea{font:inherit}
 .cq img{width:150px; height:150px; image-rendering:pixelated; border-radius:10px}
 .cq .btn{width:100%}
 .foot{color:#fff; text-align:center; opacity:.8; font-weight:700; padding:6px 0 26px; font-size:14px}
+.footlink{color:#fff; text-decoration:underline; text-underline-offset:3px; opacity:.9}
+.footlink:hover{opacity:1}
 
 /* modal */
 .modal{position:fixed; inset:0; background:rgba(12,5,30,.66); backdrop-filter:blur(6px); display:none; align-items:flex-end; justify-content:center; z-index:50; padding:0}

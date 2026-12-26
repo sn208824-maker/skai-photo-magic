@@ -106,7 +106,7 @@
       '<div class="cqr">' +
       '<div class="cq"><img src="' + A + 'qr-instagram.png" alt="QR-код Instagram @skaibynadezhda" width="150" height="150"><a class="btn btn-pink" href="https://www.instagram.com/skaibynadezhda/" target="_blank" rel="noopener">Instagram @skaibynadezhda</a></div>' +
       '<div class="cq"><img src="' + A + 'qr-whatsapp.png" alt="QR-код WhatsApp +7 776 022 12 92" width="150" height="150"><a class="btn btn-teal" href="https://wa.me/77760221292" target="_blank" rel="noopener">WhatsApp +7 776 022 12 92</a></div>' +
-      '</div></section><div class="foot">SKAi · Фото-превращения</div>';
+      '</div></section><div class="foot">SKAi · Фото-превращения · <a class="footlink" href="' + ROOT + 'privacy/">Политика конфиденциальности</a></div>';
   }
   function modalHtml() {
     return '<div class="modal" id="keyModal" role="dialog" aria-modal="true" aria-labelledby="keyTitle"><div class="sheet">' +
